@@ -1,0 +1,115 @@
+/* --- LAYOUT GRID --- */
+.dashboard-grid-row {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr; /* Graph gets more space */
+  gap: 20px;
+  width: 100%;
+}
+
+/* --- EARNINGS OVERVIEW (eo-) --- */
+.eo-card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+  border: 1px solid #f1f5f9;
+}
+
+.eo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.eo-title { font-size: 15px; color: #64748b; font-weight: 600; margin: 0; }
+.eo-amount { font-size: 24px; color: #1e293b; font-weight: 600; margin: 4px 0; }
+
+.eo-toggle {
+  background: #f1f5f9;
+  padding: 4px;
+  border-radius: 8px;
+  display: flex;
+}
+
+.eo-toggle button {
+  border: none;
+  background: transparent;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 6px;
+  color: #64748b;
+}
+
+.eo-toggle button.active {
+  background: white;
+  color: #1e293b;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.eo-chart-container { margin-top: 30px; position: relative; }
+.eo-svg { width: 100%; height: 150px; overflow: visible; }
+
+.eo-days {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+/* --- QUICK ACTIONS (qa-) --- */
+.qa-card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+  border: 1px solid #f1f5f9;
+}
+
+.qa-title { font-size: 14px; color: #1e293b; font-weight: 700; margin: 0 0 20px 0; }
+
+.qa-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.qa-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 5px;
+  border: 2px solid hsl(210, 33%, 91%);
+  border-radius: 12px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  background: #ffffff;
+}
+
+.qa-item:hover {
+  background: #f8fafc;
+  transform: translateY(-2px);
+  border-color: #e2e8f0;
+}
+
+.qa-icon {
+  font-size: 22px;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  margin-bottom: 8px;
+}
+
+.qa-item span {
+  font-size: 11px;
+  font-weight: 600;
+  color: #475569;
+  text-align: center;
+}

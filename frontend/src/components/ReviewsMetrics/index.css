@@ -1,0 +1,180 @@
+.rm-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 24px;
+  margin-top: 25px;
+  align-items: start;
+}
+
+.rm-card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  border: 1px solid #f1f5f9;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+
+.rm-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.rm-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+}
+
+.rm-avg-pill {
+  background: #fffbeb;
+  color: #b45309;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.star-fill {
+  fill: #f59e0b;
+  color: #f59e0b;
+  font-size: 14px;
+}
+
+/* REVIEWS BLOCK */
+.rm-review-block {
+  padding: 16px 0;
+  border-bottom: 2px solid #f8fafc;
+}
+
+.rm-review-block:last-child {
+  border-bottom: none;
+}
+
+.rm-user-info {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.rm-avatar {
+  width: 40px;
+  height: 40px;
+  background: #eff6ff;
+  color: #1f5fd1;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.rm-meta {
+  flex: 1;
+}
+
+.rm-name-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.rm-user-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.rm-time-stamp {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.rm-star-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.star-group {
+  display: flex;
+  gap: 2px;
+}
+
+.star-active {
+  color: #f59e0b;
+  fill: #f59e0b;
+  font-size: 12px;
+}
+
+.star-dim {
+  color: #e2e8f0;
+  fill: #e2e8f0;
+  font-size: 12px;
+}
+
+.rm-task-label {
+  font-size: 11px;
+  color: #94a3b8;
+  font-weight: 600;
+}
+
+/* THE FIX: Alignment for Review Text */
+.rm-text {
+  font-size: 13.5px;
+  color: #475569;
+  line-height: 1.5;
+  margin: 0;
+  padding-left: 52px; /* Aligns text under the name, next to avatar */
+  margin-top: -2px; /* Snaps text closer to the star row */
+}
+
+/* METRICS */
+.rm-metric-box {
+  margin-bottom: 22px;
+}
+
+.rm-metric-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.rm-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.rm-val {
+  font-size: 13px;
+  font-weight: 800;
+  color: #1f5fd1;
+}
+
+.rm-bar-bg {
+  height: 8px;
+  background: #f1f5f9;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.rm-bar-fill {
+  height: 100%;
+  background: #1f5fd1;
+  border-radius: 10px;
+  transition: width 0.4s ease-in-out;
+}
+
+.rm-sub-text {
+  font-size: 11px;
+  color: #94a3b8;
+  margin-top: 6px;
+}

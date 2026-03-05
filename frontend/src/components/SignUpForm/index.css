@@ -1,0 +1,62 @@
+/* ... Keep previous styles from LoginForm ... */
+
+.role-icon {
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+.signup-card {
+    flex: 1;
+    background: var(--white);
+    padding: 30px 40px; /* Adjusted padding for more fields */
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    max-width: 500px;
+    width: 100%;
+}
+
+.error-msg {
+    color: #ff3333;
+    font-size: 11px;
+    margin-top: 4px;
+    font-weight: 500;
+}
+
+.signup-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+/* Ensure images scale correctly */
+.signup-logo {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Toggle buttons spacing */
+.toggle-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Mobile adjustments */
+@media screen and (max-width: 768px) {
+    .signup-card {
+        padding: 20px;
+        margin-top: 10px;
+    }
+    
+    .signup-logo {
+        max-width: 200px;
+    }
+}

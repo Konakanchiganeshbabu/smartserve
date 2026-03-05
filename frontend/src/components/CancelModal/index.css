@@ -1,0 +1,138 @@
+.bookings-list .cancel-btn,
+.bookings-list .rebook-btn,
+.modal-actions .no-btn,
+.modal-actions .yes-btn,
+.close-x {
+  cursor: pointer !important; /* Forces the hand icon */
+}
+
+/* --- MODAL GLOBAL OVERRIDES --- */
+.popup-content {
+  margin: auto !important;
+  width: 90% !important;
+  max-width: 400px !important;
+  border: none !important;
+  border-radius: 16px !important;
+  padding: 0 !important;
+  background: transparent !important;
+}
+
+.modal-content {
+  background: white;
+  padding: 32px 24px;
+  border-radius: 16px;
+  position: relative;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+/* TOP RIGHT CLOSE ICON */
+.close-x {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #f1f5f9;
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  cursor: pointer; /* Added cursor pointer */
+  color: #64748b;
+  transition: all 0.2s ease;
+}
+
+.close-x:hover {
+  background: #fee2e2;
+  color: #ef4444;
+  transform: rotate(90deg);
+}
+
+/* MODAL TEXT */
+.modal-title {
+  margin: 0 0 10px 0;
+  font-size: 20px;
+  color: #0f172a;
+  font-weight: 700;
+}
+
+.modal-description {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+/* CANCEL MODAL BUTTONS (YES/NO) */
+.modal-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.no-btn {
+  flex: 1;
+  padding: 10px;
+  background: #f1f5f9;
+  color: #475569;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer; /* Added cursor pointer */
+  transition: background 0.2s;
+}
+
+.no-btn:hover {
+  background: #e2e8f0;
+}
+
+.yes-btn {
+  flex: 1;
+  padding: 10px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer; /* Added cursor pointer */
+  transition: background 0.2s;
+}
+
+.yes-btn:hover {
+  background: #dc2626;
+}
+
+/* TRIGGER BUTTONS ON CARDS */
+.cancel-btn {
+  background: #fff1f2;
+  color: #e11d48;
+  border: 1px solid #ffe4e6;
+  padding: 6px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 13px;
+  transition: all 0.2s;
+}
+
+.cancel-btn:hover {
+  background: #ffe4e6;
+}
+
+.rebook-btn {
+  background: #10609D;
+  color: white;
+  border: none;
+  padding: 7px 18px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer; /* Added cursor pointer */
+  transition: background 0.2s;
+}
+
+.rebook-btn:hover {
+  background: #0d4e80;
+}

@@ -1,0 +1,186 @@
+/* Color Variables */
+:root {
+    --primary-blue: #10609D;
+    --accent-orange: #F38118;
+    --bg-light: #F4F7F9;
+    --text-dark: #2D2D2D;
+    --white: #ffffff;
+}
+
+.bg-container {
+    background-color: var(--bg-light);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.main-wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    max-width: 1200px;
+    width: 100%;
+    gap: 40px;
+}
+
+/* Logo Section Logic */
+.logo-section {
+    flex: 1.2;
+    display: flex;
+    justify-content: center;
+}
+
+.login-logo {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+}
+
+/* Login Card Styling */
+.login-card {
+    flex: 1;
+    background: var(--white);
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); /* Professional Shadow */
+    max-width: 400px;
+    width: 100%;
+}
+
+/* Toggle Switch */
+.toggle-container {
+    display: flex;
+    background: #f0f0f0;
+    padding: 5px;
+    border-radius: 50px;
+    margin-bottom: 30px;
+}
+
+.toggle-btn {
+    flex: 1;
+    border: none;
+    padding: 10px;
+    border-radius: 50px;
+    cursor: pointer;
+    background: transparent;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.active-user {
+    background: var(--primary-blue);
+    color: white;
+}
+
+.active-provider {
+    background: var(--accent-orange);
+    color: white;
+}
+
+/* Form Styling */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--text-dark);
+}
+
+.input-group input {
+    padding: 12px 16px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+    background-color: #fcfcfc;
+}
+
+.input-group input:focus {
+    border-color: var(--primary-blue);
+}
+
+.forgot-pass-wrapper {
+    text-align: right;
+    margin-bottom: 25px;
+}
+
+.forgot-pass-wrapper a {
+    font-size: 13px;
+    color: var(--primary-blue);
+    text-decoration: none;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.bg-blue { 
+    background-color: var(--primary-blue); 
+}
+
+.bg-orange { 
+    background-color: var(--accent-orange); 
+}
+
+.bg-blue:hover { opacity: 0.9; }
+.bg-orange:hover { opacity: 0.9; }
+
+.signup-link {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #666;
+}
+
+.signup-link a {
+    color: var(--primary-blue);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* --- MOBILE RESPONSIVENESS --- */
+@media screen and (max-width: 768px) {
+    .main-wrapper {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .login-logo {
+        max-width: 250px; /* Smaller logo for mobile */
+    }
+
+    .login-card {
+        padding: 25px;
+    }
+}
+
+/* 🔴 Backend Error Message Styling */
+.error-msg {
+    color: #ff3b3b;
+    font-size: 12px;
+    margin-top: 6px;
+    font-weight: 600;
+}
+
+/* Small responsive improvement */
+@media screen and (max-width: 480px) {
+    .error-msg {
+        font-size: 11px;
+    }
+}
+

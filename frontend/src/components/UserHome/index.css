@@ -1,0 +1,163 @@
+.home-container {
+  min-height: 100vh;
+}
+
+/* --- Laptop / Desktop Styling --- */
+.home-desktop {
+  display: block;
+}
+
+.hero-section {
+  background-size: cover;
+  background-position: center;
+  min-height: calc(100vh - 80px); /* Subtracting navbar height */
+  display: flex;
+  align-items: center;
+  padding: 0 5%;
+}
+
+.hero-content {
+  max-width: 1200px;
+  width: 100%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hero-text-side {
+  flex: 1;
+  color: #ffffff; /* Assuming the BG is dark like the mockup */
+}
+
+.hero-heading {
+  font-size: 56px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero-subtext {
+  font-size: 20px;
+  opacity: 0.9;
+  margin-bottom: 40px;
+  max-width: 500px;
+}
+
+.app-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.app-btn {
+  height: 45px;
+  cursor: pointer;
+}
+
+.hero-image-side {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hero-illustration {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+}
+
+/* ===============================
+   Mobile Styling
+   =============================== */
+
+.home-mobile {
+  display: none;
+  background-color: #ffffff;
+}
+
+/* Mobile Header */
+.mobile-header {
+  height: 60px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ffffff;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.mobile-logo {
+  height: 90px; /* increased size */
+  width: auto;
+  object-fit: contain;
+}
+
+.user-avatar-circle {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: #4f46e5;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Mobile Hero Section */
+.mobile-hero {
+  min-height: calc(100vh - 60px - 64px);
+  /* 60px header + ~64px bottom nav */
+
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.mobile-hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.mobile-heading {
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.mobile-subtext {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 300px;
+  margin-bottom: 20px;
+}
+
+.mobile-hero-img {
+  width: 100%;
+  max-width: 240px;
+  height: auto;
+  margin-top: 16px;
+}
+
+/* ===============================
+   Responsive Breakpoint
+   =============================== */
+
+@media (max-width: 768px) {
+  .home-desktop {
+    display: none;
+  }
+
+  .home-mobile {
+    display: block;
+  }
+}
